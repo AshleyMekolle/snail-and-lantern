@@ -1,0 +1,37 @@
+{
+  "name": "snail-and-lantern",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run content && next dev",
+    "content": "node scripts/build-content.ts",
+    "build": "npm run content && next build && node scripts/build-sw.mjs",
+    "start": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint",
+    "check:quotes": "node scripts/verify-quotes.mjs",
+    "check:bible": "node scripts/check-italics.ts",
+    "test": "node tests/run.mjs"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/literata": "^6.0.1",
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/im-fell-english": "^6.0.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "playwright": "^1.66.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

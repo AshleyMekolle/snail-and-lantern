@@ -1,0 +1,46 @@
+title: Did I choose this?
+blurb: If God knows what I will do, and my genes and my childhood explain the rest, where am I?
+question: Think of the last thing you did that you are ashamed of. Would you rather be told that you could not help it, or that you could?
+people: Augustine, Aquinas, Paul
+===
+You snap at somebody, and afterwards you look for the reason. You had slept badly. Your father had the same temper. The remark touched something old. After a while there are so many reasons that there seems to be no room left for you.
+
+It is one of the most ordinary experiences there is, and it leads straight into one of the deepest holes in philosophy. There are two ways to fall in. One is through science: every event has causes, my brain is made of events, and so whatever I do was going to happen. The other is through theology: if God already knows what I shall do tomorrow, can I do anything else?
+
+## What we cannot stop believing
+
+Aquinas had a very practical reply to the first.
+
+<<aquinas-freewill>>
+
+It is not a proof. But he has noticed that nobody manages to live as if it were false. The professor who has shown that there is no freedom will still be hurt if you do not come to her lecture. We argue, promise, thank and forgive, and every one of these supposes that somebody is there who could have done otherwise, or at least that it was truly they who did it.
+
+As for foreknowledge, Augustine said that knowing is not the same as causing. If I see you walking down the road, my seeing does not move your legs. God, he thought, does not look ahead down a line of time as we do, but sees it all as present. That may help. It leaves a good deal over.
+
+## Augustine changes his mind
+
+He is the most interesting witness, as he argued on both sides. When he was young he wrote in defence of free choice, against people who blamed evil on a dark force. Later on he looked more closely at his own life. He remembered wanting to change, and praying for it, and what he had really prayed:
+
+<<augustine-notyet>>
+
+Anyone who has tried to give something up will recognise that. He wanted it and he did not want it. He was not being pushed by anyone else, and still he could not do it. He came to believe that the will is free in the way that a person who is ill is free to get up. Nobody is holding them down. They need to be made well.
+
+Paul had said it before him, in what may be the most honest paragraph in his letters.
+
+[[Romans 7:15]]
+
+So the Christian picture is odd. It does not say that you are a machine. Nor does it say that you are a small king who can do anything if you try. It says that you are responsible, and that you are not well, and that you will need help to be free.
+
+## Where Christians divide
+
+If grace comes first, does it come to everybody? Can a person refuse it? Followers of Augustine and Calvin say that God chooses whom he will bring to faith, and that this is mercy, since no one had a claim. Those who follow Arminius and Wesley, with the Orthodox and most Catholics in their own ways, hold that grace is offered to all and makes a free answer possible. Each side has passages that the other finds awkward. Philippians has both in one sentence: [[Philippians 2:12|work out your own salvation with fear and trembling]], and then, [[Philippians 2:13|For it is God who works in you]]. Paul writes “for”, as though the second were a reason for the first and not a problem with it.
+
+## The strongest objection
+
+It can be put very simply. If God made me, and knew exactly what I would do, and could have made me otherwise, then how can he blame me? You do not make a clock that runs slow and then punish it. Calling it “mystery” is what people do when they have been caught in a contradiction.
+
+Paul knew the objection. He puts it into somebody’s mouth in Romans 9, and his answer is, more or less, who are you to talk back? Many readers have found that this is not one of his better moments. Others say that he is refusing to let us put God in the dock, and that we would not be fit to judge if we did.
+
+The most that can be said, without cheating, is that the Bible never uses God’s power as an excuse for us, and never uses our freedom as a limit on him. It keeps hold of both ends of the rope and does not show where they join. You may decide that they do not join. Many good minds have. But you will find that you still get up tomorrow and choose what to say to the person you snapped at.
+
+That seems the right place to work on it. Reasons may explain what I did. They do not have to decide what I do about it.

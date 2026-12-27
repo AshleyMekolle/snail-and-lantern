@@ -1,0 +1,42 @@
+title: Does my work matter to God?
+blurb: For people whose calling involves a lot of meetings.
+question: Who is better off because you did your job last week? Can you picture one of them?
+people: Luther, Weil, the Teacher, Bezalel
+===
+In a good many churches you will hear about work in two connections: that it may be an idol, and that you could give some of the money away. Both may be so. But you spend about a third of your waking life at it, and it would be odd if God were only interested in the car park.
+
+The Bible begins with somebody working. God makes, looks at it, and says that it is good; and then a human being is put into a garden, before anything has gone wrong, [[Genesis 2:15|to cultivate and keep it]]. Work is not the punishment. What comes with the fall is the thorns.
+
+Anyone who has shipped software will know about the thorns. You fix one thing and two others come up.
+
+## Not just the holy jobs
+
+The first person in the Bible who is said to be filled with God’s Spirit for a task is neither a prophet nor a priest. He is a craftsman. His name was Bezalel, and God filled him, it says, [[Exodus 31:3|in wisdom, and in understanding, and in knowledge, and in all kinds of workmanship]], so that he could cut stones and carve wood.
+
+It took the church a long time to get hold of this. In the Middle Ages, to have a *vocation* meant that you were a monk, a nun or a priest. Martin Luther, who had been a monk, came to think that this was backwards. God does not need your good works, he said, but your neighbour does. When you ask God for daily bread, it reaches you by way of the farmer and the miller and the baker. They may not know it, but they are how God is answering. He called such jobs the masks of God.
+
+So the first question about a job is not “is it spiritual?” or even “does it fulfil me?” It is whether somebody is served by it. If you keep a payments system running, then people whom you will never meet are paid on Friday. That is as near to daily bread as most prayers get.
+
+## Attention
+
+Simone Weil gave up teaching for a time to work in factories, as she wanted to know what it was like. It nearly broke her. She wrote about how a machine and a stopwatch can empty a person until they have no thoughts left. She was not romantic about it. Some work is bad, and calling it a vocation is only a way to get it done for less.
+
+But she wrote an essay too about school exercises, in which she says that any real effort of attention, even to a geometry problem that you never manage to solve, makes you more able to attend to God, and to someone in pain. What trains the one trains the other. If she is right, then an afternoon spent looking patiently at something which does not make sense, without forcing it, is not wasted, even if you find on Monday that it was a typo.
+
+## The strongest objection
+
+It is a pleasant thing to say to people with interesting jobs. A great part of the world’s work is dull, badly paid and bad for you, and is done by those with no choice. To tell them that God is honoured by it has been the bosses’ favourite sermon since there were bosses. And much of the well-paid work is no better: it persuades people to buy what they do not need, or to look at a screen for longer. Is that a mask of God too?
+
+No. It does not follow from “work is good” that each job is. Luther’s test has an edge on it. If nobody is served, or if somebody is harmed, then calling it a vocation won’t mend it. The prophets were not gentle to anyone who built a house on unpaid wages. [[Jeremiah 22:13|who uses his neighbor’s service without wages]] is among the people whom Jeremiah calls down woe on.
+
+It means that you might have to ask some awkward questions where you work, and now and then you may have to leave. It means as well that someone who cleans an office at night is owed a proper wage, *because* the work matters, and not a sermon in place of one.
+
+## And it is not everything
+
+[[Ecclesiastes 2:22-23]]
+
+The Teacher built houses, planted vineyards, and lay awake. He had asked his work to make him permanent, and it could not. Yours can’t either. In ten years nobody will be running that code.
+
+Paul, at the end of his long chapter about the resurrection, comes down to earth with a bump and says something about work. You might have expected him to say that none of it counts any more. He says that since Christ is risen, [[1 Corinthians 15:58|your labor is not in vain in the Lord]]. He does not explain how. But he evidently thought that what is done in love is somehow kept: not the code, perhaps, but whatever was in it of care for whoever was on the other end.
+
+You can do it well, then, and you can go home. They are both ways of saying that you are not God.

@@ -1,0 +1,27 @@
+export type Voice = { name: string; channel: string; stands: string; why: string; careful?: string; video: { id: string; title: string } };
+/** YouTube channels, each opened and checked in December 2026. Notes are this app's own. */
+export const voices: { title: string; line: string; list: Voice[] }[] = [
+  { title: "To understand what you’re reading", line: "Start with one of these.", list: [
+    { name: "BibleProject", channel: "UCVfwlh9XpX2Y_tQfjeln9QA", stands: "Protestant, broadly evangelical, used across churches", why: "Short animated films that lay out a whole book of the Bible on one page. Watch the one on Mark before you begin Starting Again.", video: { id: "HGHqu9-DtXk", title: "Gospel of Mark Summary: A Complete Animated Overview" } },
+    { name: "ReligionForBreakfast", channel: "UCct9aR7HC79Cv2g-9oDOTLw", stands: "Academic. Not a devotional channel, and not a church", why: "A scholar of religion explains where things came from. Good for a realist who wants to know what historians think, whatever they believe.", careful: "It won’t tell you what to do with it. That part is yours.", video: { id: "SCy7NuujCLc", title: "How Did the New Testament Form?" } },
+  ] },
+  { title: "For the hard questions", line: "They don’t agree with each other, which is the point.", list: [
+    { name: "Gospel in Life", channel: "UCQmUmqrMGfnesNpdL7T282Q", stands: "Presbyterian. Talks by Tim Keller, who died in 2023", why: "He spoke for years to sceptical professionals in New York, and assumes that you’re clever and unconvinced.", video: { id: "qOE6jJ4EGqg", title: "Questioning Christianity Ep 1: Faith & Proof" } },
+    { name: "Bishop Robert Barron", channel: "UCcMjLgeWNwqL2LBGS-iPb1A", stands: "Roman Catholic", why: "Aquinas and Augustine, explained at speed by somebody who clearly loves them.", careful: "He also comments on culture and politics. You can take the one and leave the other.", video: { id: "UgpJ_MULvdI", title: "The Problem of Evil" } },
+    { name: "Truth Unites", channel: "UCtWDnUokOD--s2aFxLT5uVA", stands: "Protestant (Gavin Ortlund)", why: "Careful and kind about disagreements between churches, and honest about uncertainty.", video: { id: "jhdGDxn4jMs", title: "What If You’re Not Sure Whether God Exists?" } },
+    { name: "Premier Unbelievable?", channel: "UC0p2OAXVoo9M1Z126B3fe3w", stands: "A Christian broadcaster that puts believers and non-believers at one table", why: "You hear the strongest objection from someone who really holds it.", video: { id: "ImMnDHLomhc", title: "Why does God allow suffering? Peter Singer vs Andy Bannister" } },
+    { name: "The Veritas Forum", channel: "UCsJezu3tK45jPs0ywrq0S0Q", stands: "Christian, held at universities, with guests of every view", why: "Long talks by academics. Good with ironing.", video: { id: "-eBrB0Ts7Yk", title: "What To Do With Your Doubts | Meghan Sullivan" } },
+  ] },
+  { title: "For learning to pray and to stop", line: "One at a time. Then switch it off and try it.", list: [
+    { name: "24-7 Prayer", channel: "UCJuxgOp1QBXfb-qFQONAtiA", stands: "Interdenominational, with charismatic roots", why: "The Prayer Course has a whole series on prayers that weren’t answered, by people who’ve been there.", video: { id: "lFk6QLQUmmc", title: "God on Mute: Engaging the Silence" } },
+    { name: "Lectio 365", channel: "UC6WJQ5DtCt7ZTJqtTRiOsYA", stands: "Interdenominational, from the 24-7 Prayer people", why: "Short, unhurried, and good on old ways of praying.", video: { id: "63YpBZb3ivk", title: "The Examen - Night Prayers Conversation" } },
+    { name: "Practicing the Way", channel: "UCllhd64C9fj266O5ekrNPaQ", stands: "Protestant, evangelical", why: "Practical teaching on sabbath, silence and slowing down, for people with calendars.", video: { id: "DdA2C3l-xFg", title: "Sabbath: Rest, An Act of Resistance" } },
+    { name: "Ancient Faith", channel: "UCOA_vxLRZ3-PWpFBdHR-AyA", stands: "Eastern Orthodox", why: "A tradition that many Western Christians have never met, with a very old way of praying in one sentence.", video: { id: "Em3crrbaH5w", title: "The Jesus Prayer" } },
+    { name: "Ascension Presents", channel: "UCVdGX3N-WIJ5nUvklBTNhAw", stands: "Roman Catholic", why: "Father Mike Schmitz talks very fast and is very encouraging.", video: { id: "BO3YJHZVdxs", title: "Fr. Mike’s Prayer for Beginners" } },
+  ] },
+  { title: "For real life", line: "Work, illness, and other people’s churches.", list: [
+    { name: "Kate Bowler", channel: "UCf8m7lNdR7YVieU0muCg5cg", stands: "Christian historian who has written about living with cancer", why: "Nobody is better on why “everything happens for a reason” isn’t a kind thing to say. Funny as well.", video: { id: "BN9N5lUHJh0", title: "Everything happens for a reason....and other lies I’ve loved" } },
+    { name: "Regent College", channel: "UCH7L383tQPdVntLEdLidGZw", stands: "A graduate theology school in Vancouver, evangelical and interdenominational", why: "Theology for people with jobs. Look for the short films about work.", video: { id: "XAOCQwTiGc8", title: "Audrey: Why Do We Work?" } },
+    { name: "Matt Whitman", channel: "UC3vIOVJiXigzVDA2TYqaa0Q", stands: "Protestant, and curious", why: "He visits churches that aren’t his and asks polite, basic questions. Useful before you visit one yourself.", video: { id: "KX4zpZE-Yqk", title: "A Protestant With Tons of Questions Visits a Beautiful Orthodox Church" } },
+  ] },
+];
